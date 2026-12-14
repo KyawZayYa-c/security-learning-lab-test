@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+web/.next/
+web/out/
+web/build/
+
+# Environment files (never commit real credentials or the lab AES key)
+.env
+.env.*
+!.env.example
+!.env.local.example
+server/.env
+web/.env.local
+
+# Uploaded lab files (keep the directory, ignore its contents)
+server/src/storage/uploads/*
+!server/src/storage/uploads/.gitkeep
+
+# Isolated lab MySQL data directory (contains only dummy lab rows)
+database/.labdb/
+
+# Test and coverage output
+coverage/
+*.lcov
+
+# Logs and process files
+*.log
+npm-debug.log*
+logs/
+
+# Build artefacts (optional C demo)
+labs/buffer-overflow-c/*.exe
+labs/buffer-overflow-c/*.out
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
